@@ -7,5 +7,8 @@ flatpak install flathub org.gnome.DejaDup
 # install Vesktop
 flatpak install flathub dev.vencord.Vesktop
 
-# install vesktop
+# install obsidian
 flatpak install flathub md.obsidian.Obsidian
+
+# gear lever, important
+flatpak install flathub it.mijorus.gearlever
