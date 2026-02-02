@@ -6,3 +6,6 @@ flatpak install flathub org.gnome.DejaDup
 
 # install Vesktop
 flatpak install flathub dev.vencord.Vesktop
+
+# install vesktop
+flatpak install flathub md.obsidian.Obsidian
