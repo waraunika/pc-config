@@ -1,5 +1,9 @@
-# text editor: nvim
-sudo dnf install nvim
+# fastfetch
+# neovim
+# evince
+# KDE kdeconnect
+# Kitty Terminal
+# Texlive full
+sudo dnf install fastfetch nvim evince kitty texlive-schme-full
 
 sudo dnf remove papers
-sudo dnf install evince
